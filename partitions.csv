@@ -1,0 +1,6 @@
+# Name,   Type, SubType, Offset,   Size
+nvs,      data, nvs,     0x9000,   0x6000
+phy_init, data, phy,     0xf000,   0x1000
+factory,  app,  factory, 0x10000,  0xF0000
+# Per-beacon identity and secret, written by the backend (see README). Never part of the firmware image.
+beacon,   data, 0x40,    0x100000, 0x1000

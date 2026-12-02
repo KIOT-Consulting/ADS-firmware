@@ -1,0 +1,11 @@
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+# UART0 (the CH340 USB port) carries only the JSON protocol: the console moves to UART1 (GPIO2) and logs are off.
+# ("None" does not build in v3.4: the bootloader still reads CONFIG_ESP_CONSOLE_UART_BAUDRATE.)
+CONFIG_ESP_CONSOLE_UART_CUSTOM=y
+CONFIG_ESP_CONSOLE_UART_CUSTOM_NUM_1=y
+CONFIG_LOG_DEFAULT_LEVEL_NONE=y
+CONFIG_LOG_BOOTLOADER_LEVEL_NONE=y
+# cJSON prints numbers with %g; the "nano" printf cannot, and every reply came out empty.
+CONFIG_NEWLIB_NANO_FORMAT=n

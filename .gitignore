@@ -1,0 +1,21 @@
+# Build output (rebuilt by build.sh / c3/build.sh; firmware images are uploaded in the dashboard, not stored here)
+build/
+dist/
+c3/build/
+c3/dist/
+
+# Generated from sdkconfig.defaults on every build
+sdkconfig
+sdkconfig.old
+
+# Never commit a beacon's flash file or key file: they carry its identity / secret
+*.bin
+*.bin.secret
+*-hmac-key.bin
+
+# Editors, OS, Python
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc
